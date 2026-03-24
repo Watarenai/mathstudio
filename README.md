@@ -33,7 +33,7 @@
     | :--- | :--- |
     | `VITE_SUPABASE_URL` | あなたのSupabaseプロジェクトURL |
     | `VITE_SUPABASE_ANON_KEY` | あなたのSupabase Anon Key |
-    | `VITE_STRIPE_PUBLISHABLE_KEY` | `pk_live_51T2CkVH3R2LaFbghw9mFXIVYKms6GGltwE0J3Caf5ra6G1cGL74n4hs4lZA5mJaXqNn1f0Lyn6g5n1zHTpVlWLzL00QiZHVgtm` (提供済み) |
+    | `VITE_STRIPE_PUBLISHABLE_KEY` | ` (提供済み) |
     | `VITE_SENTRY_DSN` | (任意) Sentry DSN |
     | `SENTRY_AUTH_TOKEN` | (任意) Sentry Auth Token |
 
